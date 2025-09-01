@@ -1,6 +1,7 @@
 # Elevate Therapeutic Massage Website
 
-A sophisticated, mobile-first website for Elevate Therapeutic Massage, a mobile in-home massage business serving the Tampa Bay area. Built with React, TypeScript, Vite, Tailwind CSS, and Stripe for payments.
+A sophisticated, mobile-first website for Elevate Therapeutic MCost Savings: TypeScript and Vite add no runtime costs. Free hosting (Netlify/Vercel) and Cal.com's free tier minimize expenses. Stripe fees apply only per transaction.
+Scheduling Platform: Cal.com is used for its open-source nature, customization options, and professional appearance.sage, a mobile in-home massage business serving the Tampa Bay area. Built with React, TypeScript, Vite, Tailwind CSS, and Stripe for payments.
 Project Structure
 
 index.html: Entry point for the application.
@@ -20,8 +21,13 @@ Install Node.js (v16 or higher).
 Install VS Code for development.
 
 Clone the Repository:
-git clone <repository-url>
-cd elevate-massage
+
+```bash
+git clone https://github.com/lifeplus1/ETM.git
+cd ETM
+```
+
+Install Dependencies:
 
 Install Dependencies:
 npm install
@@ -39,11 +45,10 @@ Implement server-side Stripe logic for payment processing (e.g., using Node.js o
 
 Configure Scheduling:
 
-The booking form redirects to a scheduling tool. Use either:
-Cal.com: Replace '<https://cal.com/your-username>' in src/App.tsx with your Cal.com link.
-TidyCal: Replace with your TidyCal link if preferred.
+The booking form redirects to Cal.com for appointment scheduling.
+Set up your Cal.com account and update the VITE_BOOKING_URL in your .env file with your Cal.com booking link.
 
-Sign up at Cal.com or continue using TidyCal.
+Sign up at Cal.com and configure your services and availability.
 
 Update Contact Information:
 
@@ -64,15 +69,15 @@ Mobile-First: Responsive layout for seamless use on phones and tablets.
 TypeScript: Static typing for services, form state, and components to prevent runtime errors and improve maintainability.
 Pages:
 Home: Hero section with booking CTA.
-Services: Displays seven massage services (Swedish, Deep Tissue, Sports, Lymphatic Drainage, Myofascial Release, Trigger Point, Relaxation) with descriptions, durations, and prices.
+Services: Displays seven massage services (Swedish, Deep Tissue, Sports, Lymphatic Drainage, Myofascial Release, Trigger Point, Relaxation) with descriptions, multiple durations (60/90/120/180 min), and standardized pricing around $2/minute.
 About: Brief business overview.
-Booking: Form with Stripe integration and scheduling tool redirect (Cal.com/TidyCal).
+Booking: Form with Stripe integration and Cal.com scheduling redirect.
 Testimonials: Client reviews to build trust.
 FAQ: Common questions about services and operations (8 AM–2 AM availability, Tampa Bay area).
 Contact: Placeholder for business contact details.
 
 Stripe Integration: Secure payment processing (requires server-side setup).
-Scheduling: Links to Cal.com or TidyCal for appointment booking.
+Scheduling: Cal.com integration for appointment booking.
 
 Development
 
@@ -103,6 +108,6 @@ Future Enhancements: Add a backend for booking storage, user accounts, or email 
 Testing
 
 Test the booking flow with Stripe’s test mode (use test card numbers from Stripe Docs).
-Verify scheduling redirects to your Cal.com/TidyCal link.
+Verify scheduling redirects to your Cal.com booking page.
 Ensure responsiveness across devices (use browser dev tools).
 Check TypeScript errors in VS Code to catch type-related issues.
